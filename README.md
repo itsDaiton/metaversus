@@ -4,7 +4,7 @@ Modern responsive metaverse website design made with React, Framer Motion and Ta
 
 ⚠️ **All names, information and assets used are fake and do not represent a real entity.** ⚠️
 
-Live demo can be found under this [**link**](https://metaversus-website.onrender.com/).
+Live demo can be found under this [**link**](https://metaversus-website-three.vercel.app/).
 
 ![image](https://user-images.githubusercontent.com/72783924/222011050-3d46f146-b74c-4982-a490-61fec703e96c.png)
 
